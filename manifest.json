@@ -1,0 +1,10 @@
+{
+  "name": "MeloX Music",
+  "short_name": "MeloX",
+  "description": "Your music, your mood.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090c0a",
+  "theme_color": "#0a0d0b",
+  "icons": [{"src":"images/logo.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
